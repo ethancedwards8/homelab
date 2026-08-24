@@ -29,6 +29,7 @@
             minikube
             kubectl
             fluxcd
+            k9s
           ];
         }
       );
