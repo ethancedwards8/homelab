@@ -28,8 +28,10 @@
 
             minikube
             kubectl
+            kubernetes-helm
             fluxcd
             k9s
+            cilium-cli
           ];
         }
       );
