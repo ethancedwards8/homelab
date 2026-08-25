@@ -26,7 +26,6 @@
               oracle_oci
             ]))
 
-            minikube
             kubectl
             kubernetes-helm
             fluxcd
