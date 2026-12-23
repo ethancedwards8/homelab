@@ -21,6 +21,8 @@
             git
             nixfmt
 
+            oci-cli
+
             (opentofu.withPlugins (p: with p; [
               cloudflare_cloudflare
               oracle_oci
