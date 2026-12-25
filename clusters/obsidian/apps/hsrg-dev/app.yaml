@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: docker.io/ethancedwards8/hsrg.dev:latest
+          image: docker.io/ethancedwards8/hsrg:latest
           ports:
             - containerPort: 80
 ---
