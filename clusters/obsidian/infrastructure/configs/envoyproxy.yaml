@@ -4,9 +4,9 @@ metadata:
   name: helios-public
   namespace: envoy-gateway-system
 spec:
-  provider:
-    extraArgs:
+  extraArgs:
     - --use-dynamic-base-id
+  provider:
     type: Kubernetes
     kubernetes:
       useListenerPortAsContainerPort: true
