@@ -4,3 +4,4 @@ namespace: hsrg-dev
 resources:
   - namespace.yaml
   - app.yaml
+  - listenerset.yaml

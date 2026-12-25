@@ -37,6 +37,8 @@ spec:
   parentRefs:
     - name: public
       namespace: envoy-gateway-system
+    - kind: ListenerSet
+      name: hsrg-dev
   hostnames:
     - hsrg.dev
   rules:
