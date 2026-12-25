@@ -44,4 +44,4 @@ spec:
   rules:
     - backendRefs:
         - name: ethancedwards-com
-          port: 3000
+          port: 80
