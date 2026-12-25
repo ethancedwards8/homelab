@@ -5,6 +5,8 @@ metadata:
   namespace: envoy-gateway-system
 spec:
   provider:
+    extraArgs:
+    - --use-dynamic-base-id
     type: Kubernetes
     kubernetes:
       useListenerPortAsContainerPort: true
