@@ -3,3 +3,4 @@ kind: Kustomization
 resources:
   - cilium
   - envoy-gateway
+  - cert-manager
