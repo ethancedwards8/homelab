@@ -3,3 +3,4 @@ kind: Kustomization
 resources:
   - hsrg-dev
   - theridgepodcast-com
+  - emmettcedwards-com

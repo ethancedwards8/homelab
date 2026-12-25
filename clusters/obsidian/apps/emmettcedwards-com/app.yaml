@@ -1,0 +1,47 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: emmettcedwards-com
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: emmettcedwards-com
+  template:
+    metadata:
+      labels:
+        app: emmettcedwards-com
+    spec:
+      containers:
+        - name: web
+          image: docker.io/ethancedwards8/emmettcedwards.com:latest
+          ports:
+            - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: emmettcedwards-com
+spec:
+  selector:
+    app: emmettcedwards-com
+  ports:
+    - port: 80
+      targetPort: 80
+---
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: emmettcedwards-com
+spec:
+  parentRefs:
+    - name: public
+      namespace: envoy-gateway-system
+    - kind: ListenerSet
+      name: emmettcedwards-com
+  hostnames:
+    - emmettcedwards.com
+  rules:
+    - backendRefs:
+        - name: emmettcedwards-com
+          port: 80
