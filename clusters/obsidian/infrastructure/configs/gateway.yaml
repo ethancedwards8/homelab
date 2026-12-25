@@ -10,6 +10,9 @@ spec:
       group: gateway.envoyproxy.io
       kind: EnvoyProxy
       name: helios-public
+  allowedListeners:
+    namespaces:
+      from: All
   listeners:
     - name: http
       protocol: HTTP
