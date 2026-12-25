@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hsrg-dev
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: hsrg-dev
+  template:
+    metadata:
+      labels:
+        app: hsrg-dev
+    spec:
+      containers:
+        - name: web
+          image: docker.io/ethancedwards8/hsrg.dev:latest
+          ports:
+            - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: hsrg-dev
+spec:
+  selector:
+    app: hsrg-dev
+  ports:
+    - port: 80
+      targetPort: 80
+---
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: hsrg-dev
+spec:
+  parentRefs:
+    - name: public
+      namespace: envoy-gateway-system
+  hostnames:
+    - hsrg.dev
+  rules:
+    - backendRefs:
+        - name: hsrg-dev
+          port: 80

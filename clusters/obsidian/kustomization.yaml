@@ -4,3 +4,4 @@ resources:
   - flux-system
   - infra-controllers.yaml
   - infra-configs.yaml
+  - apps.yaml
