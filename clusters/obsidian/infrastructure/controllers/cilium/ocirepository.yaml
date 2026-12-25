@@ -1,8 +1,6 @@
 apiVersion: source.toolkit.fluxcd.io/v1
 kind: OCIRepository
 metadata:
-  annotations:
-    kustomize.toolkit.fluxcd.io/prune: disabled
   name: cilium
   namespace: kube-system
 spec:
