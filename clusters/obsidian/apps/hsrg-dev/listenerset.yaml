@@ -13,6 +13,14 @@ spec:
     - name: https
       protocol: HTTPS
       port: 443
+      hostname: www.hsrg.dev
+      tls:
+        mode: Terminate
+        certificateRefs:
+          - name: hsrg-dev-tls
+    - name: https
+      protocol: HTTPS
+      port: 443
       hostname: hsrg.dev
       tls:
         mode: Terminate

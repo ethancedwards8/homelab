@@ -41,6 +41,7 @@ spec:
       name: hsrg-dev
   hostnames:
     - hsrg.dev
+    - www.hsrg.dev
   rules:
     - backendRefs:
         - name: hsrg-dev
