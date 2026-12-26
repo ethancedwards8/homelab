@@ -4,3 +4,5 @@ namespace: flux-system
 resources:
   - hsrg-dev-repository.yaml
   - hsrg-dev-policy.yaml
+  - emmettcedwards-com-repository.yaml
+  - emmettcedwards-com-policy.yaml
