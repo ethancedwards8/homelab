@@ -10,7 +10,15 @@ spec:
     name: public
     namespace: envoy-gateway-system
   listeners:
-    - name: https
+    - name: https-www
+      protocol: HTTPS
+      port: 443
+      hostname: theridgepodcast.com
+      tls:
+        mode: Terminate
+        certificateRefs:
+          - name: www.theridgepodcast-com-tls
+    - name: https-www
       protocol: HTTPS
       port: 443
       hostname: theridgepodcast.com
