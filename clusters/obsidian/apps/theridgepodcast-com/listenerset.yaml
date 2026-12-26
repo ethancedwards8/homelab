@@ -13,12 +13,12 @@ spec:
     - name: https-www
       protocol: HTTPS
       port: 443
-      hostname: theridgepodcast.com
+      hostname: www.theridgepodcast.com
       tls:
         mode: Terminate
         certificateRefs:
-          - name: www.theridgepodcast-com-tls
-    - name: https-www
+          - name: theridgepodcast-com-tls
+    - name: https
       protocol: HTTPS
       port: 443
       hostname: theridgepodcast.com
