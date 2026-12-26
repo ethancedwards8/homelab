@@ -41,8 +41,24 @@ spec:
       name: hsrg-dev
   hostnames:
     - hsrg.dev
-    - www.hsrg.dev
   rules:
     - backendRefs:
         - name: hsrg-dev
           port: 80
+---
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: hsrg-dev-www-redirect
+spec:
+  parentRefs:
+    - kind: ListenerSet
+      name: hsrg-dev
+  hostnames:
+    - www.hsrg.dev
+  rules:
+    - filters:
+        - type: RequestRedirect
+          requestRedirect:
+            hostname: hsrg.dev
+            statusCode: 301
