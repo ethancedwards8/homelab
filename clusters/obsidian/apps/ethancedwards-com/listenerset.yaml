@@ -10,6 +10,14 @@ spec:
     name: public
     namespace: envoy-gateway-system
   listeners:
+    - name: https-www
+      protocol: HTTPS
+      port: 443
+      hostname: www.ethancedwards.com
+      tls:
+        mode: Terminate
+        certificateRefs:
+          - name: ethancedwards-com-tls
     - name: https
       protocol: HTTPS
       port: 443
