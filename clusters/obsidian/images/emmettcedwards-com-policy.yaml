@@ -1,0 +1,13 @@
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImagePolicy
+metadata:
+  name: emmettcedwards-com
+spec:
+  imageRepositoryRef:
+    name: emmettcedwards-com
+  filterTags:
+    pattern: '^(?P<n>[0-9]+)-[a-f0-9]+$'
+    extract: '$n'
+  policy:
+    numerical:
+      order: asc
