@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: docker.io/ethancedwards8/hsrg:latest
+          image: docker.io/ethancedwards8/hsrg:latest # {"$imagepolicy": "hsrg-dev:hsrg-dev"}
           ports:
             - containerPort: 80
 ---

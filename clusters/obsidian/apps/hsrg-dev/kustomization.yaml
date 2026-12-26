@@ -5,3 +5,5 @@ resources:
   - namespace.yaml
   - app.yaml
   - listenerset.yaml
+  - imagerepository.yaml
+  - imagepolicy.yaml
