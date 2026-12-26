@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: docker.io/ethancedwards8/emmettcedwards.com:latest # {"$imagepolicy": "flux-system:emmettcedwards-com"}
+          image: docker.io/ethancedwards8/emmettcedwards.com:6-ad61726 # {"$imagepolicy": "flux-system:emmettcedwards-com"}
           ports:
             - containerPort: 80
 ---
