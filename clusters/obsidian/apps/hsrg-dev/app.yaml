@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: docker.io/ethancedwards8/hsrg:12-e43ff69 # {"$imagepolicy": "flux-system:hsrg-dev"}
+          image: docker.io/ethancedwards8/hsrg:13-e438324 # {"$imagepolicy": "flux-system:hsrg-dev"}
           ports:
             - containerPort: 80
 ---
