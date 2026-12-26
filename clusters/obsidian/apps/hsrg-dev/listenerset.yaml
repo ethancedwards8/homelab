@@ -10,7 +10,7 @@ spec:
     name: public
     namespace: envoy-gateway-system
   listeners:
-    - name: https
+    - name: https-www
       protocol: HTTPS
       port: 443
       hostname: www.hsrg.dev
