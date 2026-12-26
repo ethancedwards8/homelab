@@ -6,3 +6,4 @@ resources:
   - infra-configs.yaml
   - apps.yaml
   - image-automation.yaml
+  - images
