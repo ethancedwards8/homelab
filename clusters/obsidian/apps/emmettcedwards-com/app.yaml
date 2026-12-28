@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: emmettcedwards-com
 spec:
-  replicas: 2
+  replicas: 1
   selector:
     matchLabels:
       app: emmettcedwards-com
