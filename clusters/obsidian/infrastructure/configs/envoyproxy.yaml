@@ -13,6 +13,9 @@ spec:
       envoyService:
         type: ClusterIP
       envoyDeployment:
+        pod:
+          nodeSelector:
+            kubernetes.io/hostname: helios
         patch:
           type: StrategicMerge
           value:
