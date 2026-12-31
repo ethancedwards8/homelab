@@ -14,5 +14,7 @@ spec:
         kind: HelmRepository
         name: tailscale
   values:
+    ingressClass:
+      enabled: false
     proxyConfig:
       defaultTags: "tag:k8s-proxy"
