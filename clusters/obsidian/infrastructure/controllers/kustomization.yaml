@@ -4,3 +4,4 @@ resources:
   - cilium
   - envoy-gateway
   - cert-manager
+  - tailscale-operator
